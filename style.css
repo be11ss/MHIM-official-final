@@ -1,0 +1,732 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@200&display=swap');
+html, body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.king-mhim {
+  width: 150px;
+}
+
+.king-mhim-tea {
+  width: 190px;
+}
+
+.king-mhim-pointing {
+  width: 195px;
+}
+
+nav {
+  top: 0;
+  right: 0;
+  left: 0;
+  margin-bottom: 5px;
+  position: fixed;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  background: #c8b598;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 100px;
+  margin: 5px;
+  border-radius: 70px;
+  padding: 5px;
+}
+
+.logo-name{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.web-name{
+  color:#603939;
+  font-size: 40px;
+  font-family: 'Source Code Pro', monospace;
+}
+
+.logo:hover {
+  width: 100px;
+  border: 1px solid #f6f6db;
+}
+
+.pages {
+  margin: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  width: 500px;
+}
+
+footer{
+  background:#c8b598;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pages-footer{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  padding-right: 40px;
+}
+
+.footer-column{
+  display:flex;
+  flex-direction: column;
+  justify-content: left;
+  align-items: flex-start;
+  margin: 10px 10px;
+}
+
+.footer-link {
+  margin-top: 5px;
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-bottom: 0px;
+  background-color: #f6f6db;
+  padding: 10px;
+  color: black;
+  border-radius: 5px;
+}
+
+.info {
+  margin-top: 5px;
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-bottom: 0px;
+  background-color: #f6f6db;
+  padding: 10px;
+  color: black;
+  border-radius: 5px;
+}
+
+.business { /* button */
+  margin-top: 5px;
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-bottom: 0px;
+  background-color: #f6f6db;
+  padding: 10px;
+  color: black;
+  border-radius: 5px;
+}
+
+.resources {
+  margin-top: 5px;
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-bottom: 0px;
+  background-color: #f6f6db;
+  padding: 10px;
+  color: black;
+  border-radius: 5px;
+}
+
+.resource-img{
+  width: 650px;
+  border: 1px solid white;
+  border-radius: 10px;
+  
+}
+
+.about-us {
+  margin-top: 5px;
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-bottom: 0px;
+  background-color: #f6f6db;
+  padding: 10px;
+  color: black;
+  border-radius: 5px;
+}
+
+.mission-and-mhimion {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  background: #f6f6db;
+  margin: 0px;
+}
+
+.our-mission {
+  background: #A7D489;
+  border: 1px solid #A7D489;
+  border-radius: 10px;
+  width: 500px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-right: 5px;
+  
+/*   margin-left: 20px; */
+  padding: 8px;
+  font-size: 20px;
+}
+
+.mhimion {
+  background: white;
+  padding: 5px;
+  border-radius: 10px;
+  width: 1300px;
+  margin: 20px;
+}
+
+.mhimion-header {
+  display: flex;
+  justify-content: center;
+}
+
+.Mhimion-questions {
+  display: flex;
+  flex-direction: column;
+  align-content: flex-end;
+}
+
+.mhimquestion {
+  background-color: #C4DEA4;
+  border-radius: 10px;
+  margin-right: 0px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  padding-top: 10px;
+  padding-bottom: 10px;  
+  font-family: 'Montserrat', sans-serif;
+  border: 5px solid #C4DEA4;
+  width: 750px;
+  margin-left: 200px;
+  font-size: 20px;
+}
+.mhimquestion:hover {
+  background-color: #A7D489;
+  border-color: #A7D489;
+  font-size: 21px;
+}
+
+.mhimanswers {
+  background-color: #c8b598;
+  width: 750px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-right: 10px;
+  padding-left: 10px;
+  margin-left: 20px;
+  display: flex;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.businesses {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.business-total{
+  display: flex;
+  flex-direction: column;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+.business-description {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.each-business{
+  display: flex;
+  flex-direction: row;
+}
+
+h1, h2, h3, a, p, {
+  text-align: center;
+}
+
+.hurdle-pic {
+  height: 400px;
+  width: 250px;
+  object-fit: cover;
+  border: solid #c8b598 3px;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.known-jewelry-pic {
+  height: 400px;
+  width: 250px;
+  object-fit: cover;
+  border: solid #c8b598 3px;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.shine-pic {
+  height: 400px;
+  width: 250px;
+  object-fit: cover;
+  border: solid #c8b598 3px;
+  border-radius: 10px;
+}
+
+.meet-the-team-image-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.meet-the-team-images {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.meet-the-team-descriptions{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.logo-button{
+  background:;
+  border:none;
+}
+
+.business-text {
+  background: #a7d489;
+}
+
+.each-resource {
+background: #c8b598;;
+border: 3px dashed #9d8662;
+border-radius: 10px;
+margin: 15px;
+padding: 10px;
+}
+
+.resources{
+  display: flex;
+  flex-direction: column;
+}
+
+.works-cited{
+  background: #e8e8e8;
+  font-size: 15px;
+}
+
+.statistic-boxes{
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-box{
+  background:#C4DEA4;
+  border: 1px solid #C4DEA4;
+  border-radius: 5px;
+  margin: 30px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.business-text-hurdle {
+  background:#c8b598;
+  border: dashed #9d8662 3px;
+  border-radius: 10px;
+  margin-top: 5px;
+  margin-left: 15px;
+  margin-bottom: 15px;
+  padding-top: 10px;
+}
+
+.business-text-known-jewelry {
+  background:#c8b598;
+  border: dashed #9d8662 3px;
+  border-radius: 10px;
+  margin-top: 5px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  padding-top: 10px;
+}
+
+.business-text-shine {
+  background:#c8b598;
+  border: dashed #9d8662 3px;
+  border-radius: 10px;
+  margin-top: 5px;
+  margin-left: 15px;
+  margin-bottom: 15px;
+  padding-top: 10px;
+}
+
+.business-link {
+  color: black;
+  font-weight: bold;
+  font-size: 30px;
+  /*   button */
+  padding: 5px 15px;
+  border-radius: 5px;
+  background-color: #f6f6db;
+  border: 1px solid #f6f6db;
+
+}
+
+.description-hurdle {
+  font-size: 20px;
+  padding: 10px;
+}
+
+.description-known-jewelry {
+  font-size: 20px;
+  padding: 10px;
+}
+
+.description-shine {
+  font-size: 20px;
+  padding: 10px;
+}
+
+.business-bio {
+  font-size: 20px;
+  background: #C4DEA4;
+  margin-top: 150px;
+  margin-bottom: 15px;
+  margin-right: 80px;
+  margin-left: 80px;
+  border-radius: 10px;
+  border: dashed #a7d489 3px;
+}
+
+button.hover {
+  text-decoration: underline;
+}
+
+.each-business-hurdle {
+  display: flex;
+  align-items: center;
+}
+/* resources */
+.resources-header {
+  border-radius: 10px;
+  border: dashed #a7d489 3px;
+  font-size: 20px;
+  background: #C4DEA4;
+  margin-top: 100px;
+  margin-bottom: 15px;
+  margin-right: 60px;
+  margin-left: 60px;
+}
+
+.motto-page {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  background: #C4DEA4;
+   border: 1px solid #C4DEA4;
+   border-radius: 5px;
+   margin: 25px 10px;
+   padding: 75px 10px;
+  margin-top: 150px;
+ }
+
+ .motto-left{
+  display: flex;
+   flex-direction: column;
+   align-items: flex-start;
+   font-family: 'Montserrat', sans-serif;
+   padding-left: 40px;
+ }
+
+.motto-words1{
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.motto-words1{
+  padding: 0;
+  margin-top: 0;
+}
+
+.motto-img{
+  border: 1px solid white;
+  width: 700px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: flex;
+  justify-content: flex-end;
+  margin-left: 10px;
+}
+
+.motto{
+  display: flex;
+  justify-content: flex-start;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 40px;
+}
+
+.motto-img-div {
+  display: flex;
+  flex-direction: column;
+}
+
+.motto-img-source {
+  font-size: 10px;
+  margin-left: 10px;
+}
+
+.learn-more{
+  background: #f6f6db;
+  border: 1px solid #f6f6db;
+  border-radius: 25px;
+  padding: 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+}
+
+.learn-more:hover{
+  font-size: 16px;
+  background-color: #e8e8d4;
+  border-color: #e8e8d4;
+}
+
+.stat-intro{
+   display: flex;
+   flex-direction: column;
+   align-items: space-around;
+   margin: 75px;
+    margin-top: 100px;
+ }
+
+ .stat-intro-center{
+   text-align: center;
+}
+
+.stat-text{
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-header{
+   display: flex;
+   flex-direction: column;
+   background: #f6f6db;
+  padding: 20px;
+   margin: 20px;
+ }
+
+ .cultural-stigma-picture {
+   display: flex;
+   flex-direction: row;
+ }
+
+ .stigma-img{
+   display: flex;
+   flex-direction: column;
+ }
+
+.stat-img{
+  width: 400px;
+  border: 1px solid black;
+  border-radius: 5px;
+  margin: 20px 20px;
+}
+
+.stigma.img{
+  display: flex;
+  align-items: space-evenly;
+  flex-direction: column;
+}
+
+.important {
+  background: #f6f6db;
+  padding: 10px;
+  border: 1px solid #f6f6db;
+  border-radius: 5px;
+}
+
+ .resource-link {
+  color: black;
+  font-weight: bold;
+  font-size: 30px;
+  padding: 5px 15px;
+  border-radius: 5px;
+  background-color: #f6f6db;
+  border: 1px solid #f6f6db;
+}
+
+
+.resource-behavioral-healthcare-header {
+  color: black;
+  font-weight: bold;
+  font-size: 30px;
+  text-decoration: underline;
+  padding: 5px 15px;
+  border-radius: 5px;
+  background-color: #f6f6db;
+  border: 1px solid #f6f6db;
+  margin-left: 60px;
+  margin-right: 60px;
+}
+
+.behavioral-health-link {
+  color: black;
+  font-size: 20px;
+}
+
+
+.resources-why-this-matters {
+  font-size: 20px;
+}
+
+.resources-page{
+  display: flex;
+  flex-direction: column;
+  juftify-content: center;
+}
+
+.resources-description {
+  font-size: 20px;
+  padding: 10px;
+}
+
+.office-and-mental {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.first-aid {
+  width: 95%;
+}
+
+.info:hover {
+  height: 23px;
+  width: 45px;
+  background-color: #e8e8d4;
+  font-size: 17px;
+  display: flex;
+  justify-content: center;
+}
+
+.business:hover {
+  height: 23px;
+  width: 100px;
+  background-color: #e8e8d4;
+  font-size: 17px;
+  display: flex;
+  justify-content: center;
+}
+
+.resources:hover {
+   height: 23px;
+   width: 92px;
+   background-color: #e8e8d4;
+   font-size: 17px;
+   display: flex;
+   justify-content: center;
+ }
+
+ .about-us:hover {
+   height: 23px;
+   width: 85px;
+   background-color: #e8e8d4;
+   font-size: 17px;
+   display: flex;
+   justify-content: center;
+ }
+
+ /* meet the team */
+ .imagebox1 {
+   background-color: #C4DEA4;
+   display: flex;
+   justify-content: space-evenly;
+   padding: 15px;
+   border: 3px solid #c8b598;
+   border-radius: 10px;
+   margin-right: 30px;
+   margin-left: 30px;
+ }
+
+ .imagebox2 {
+   background-color: #C4DEA4;
+   display: flex;
+   justify-content: space-evenly;
+   border: 3px solid #c8b598;
+   border-radius: 10px;
+   padding: 15px;
+   margin-top: 30px;
+   padding-bottom: 20px;
+   margin-right: 30px;
+   margin-left: 30px;
+ }
+
+ .meetimages {
+   border: 3px solid #c8b598;
+   border-radius: 10px;
+   height: 300px;
+   width: 250px;
+   object-fit: cover;
+   margin-top: 20px;
+   margin-bottom: 20px;
+   margin-right: 30px;
+   margin-left: 30px;
+ }
+
+.meet-the-team-title{
+  margin-top: 100px;
+}
+
+ .meetdescription {
+   background-color: #c8b598;
+   width: 550px;
+   margin: 10px;
+   padding: 10px;
+   border-radius: 10px;
+   border: dashed #9d8662 3px;
+   margin-top: 30px;
+ }
+
+ .meetdescriptions1 {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-evenly;
+ }
+
+ .meetdescriptions2 {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-evenly;
+ }
+
+.meetimgcenter {
+  margin-right: 200px;
+}
+
+.about-us-words {
+  font-size: 18px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.none {
+  display: none;
+}
+
+hurdle-pic:hover {
+  border-color: black;
+}
+
+.footer-header {
+  color: black;
+  font-size: 20px;
+}
+
+.fsubheaders {
+  color: 603939;
+}  
